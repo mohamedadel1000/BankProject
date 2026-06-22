@@ -86,7 +86,7 @@ To log into the system and explore different permission levels, you can use the 
 
 ## 🤝 Connect with Me
 Developed by **Mohamed Adel** Looking for an ambitious backend developer with a rock-solid foundation? Let's connect!
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile-link)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mohamed-adel-531b5b414)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohamedadel1000)
 
 ---
